@@ -1,0 +1,229 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --header-height: 64px;
+}
+
+button,
+a,
+.smooth-hover {
+  transition:
+    color 0.6s cubic-bezier(0.25, 0.1, 0.25, 1),
+    background-color 0.6s cubic-bezier(0.25, 0.1, 0.25, 1),
+    border-color 0.6s cubic-bezier(0.25, 0.1, 0.25, 1),
+    opacity 0.6s cubic-bezier(0.25, 0.1, 0.25, 1);
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  @apply bg-white text-gray-900;
+}
+/* google captcha */
+.grecaptcha-badge {
+  display: none !important;
+}
+
+@layer utilities {
+  .font-\[450\] {
+    font-weight: 400;
+    filter: contrast(112%) brightness(1.04) saturate(102%);
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.titleCertifications {
+  font-weight: 450;
+  font-size: 36px;
+  line-height: 43px;
+}
+
+.descriptionCertifications {
+  font-weight: 450;
+  font-size: 16px;
+  line-height: 24px;
+  letter-spacing: -0.02em;
+}
+
+.buttonTextCertifications {
+  font-weight: 450;
+  font-size: 16px;
+  line-height: 24px;
+  letter-spacing: -0.02em;
+}
+
+.offerServicesCertifications {
+  font-weight: 450;
+  font-size: 12px;
+  line-height: 16px;
+  letter-spacing: -0.02em;
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+    transform: translateY(5px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in {
+  animation: fade-in 0.2s ease-out;
+}
+
+.two-column {
+  column-count: 2;
+  column-fill: auto;
+  column-gap: 21px;
+  height: 539px;
+}
+
+/* for new Paragraph */
+@layer components {
+  .ila-content a {
+    @apply text-[#0AA5EA] underline underline-offset-2 transition-colors uppercase;
+  }
+
+  .ila-content h1 {
+    @apply text-[36px] mb-6;
+    font-weight: 450;
+    font-size: 36px;
+    line-height: 43px;
+    letter-spacing: 0%;
+  }
+
+  .ila-content h2 {
+    @apply text-[22px] mb-6 leading-[120%] tracking-[-0.02em];
+  }
+
+  .ila-content a:hover {
+    @apply text-[#47A3E4];
+  }
+
+  .ila-content p + p {
+    @apply mb-6;
+  }
+
+  .ila-content em {
+    @apply italic font-ilaSans;
+  }
+
+  .ila-content blockquote {
+    @apply mb-6;
+
+    padding: 16px 26px;
+    font-weight: 700;
+    font-size: 20px;
+    line-height: 28px;
+    letter-spacing: -0.6px;
+    text-transform: uppercase;
+  }
+
+  .ila-content hr {
+    @apply border-[#0AA5EA] mb-6;
+  }
+
+  /* colors */
+  .ila-content.cat-Certification blockquote,
+  .ila-content.cat-Survey blockquote {
+    color: black;
+  }
+  .ila-content blockquote {
+    color: white;
+  }
+
+  .ila-content.cat-Certification blockquote {
+    @apply bg-[#ABD4A8];
+  }
+  .ila-content.cat-Survey blockquote {
+    @apply bg-[#F4C121];
+  }
+
+  .ila-content.cat-Coffee-Chat blockquote {
+    @apply bg-[#C1AA87];
+  }
+  .ila-content.cat-Fact-Sheets blockquote {
+    @apply bg-[#6CE0E0];
+  }
+  .ila-content.cat-FAQ blockquote {
+    @apply bg-[#DD3E65];
+  }
+  .ila-content.cat-Corporate blockquote {
+    @apply bg-[#0AA5EA];
+  }
+  .ila-content.cat-Event blockquote {
+    @apply bg-[#0AA5EA];
+  }
+  .ila-content.cat-Networking blockquote {
+    @apply bg-[#FF7110];
+  }
+  .ila-content.cat-Training blockquote {
+    @apply bg-[#9AA3D8];
+  }
+}
+
+.timeline-swiper {
+  height: 400px;
+}
+
+/* for Terms & condition */
+@layer components {
+  .ila-terms-text-area {
+    @apply font-ilaSans font-[450] text-[18px] leading-[28px] tracking-[-0.02em] text-black mb-6;
+  }
+
+  .ila-terms-text-area h1 {
+    @apply text-[36px] leading-[43px] tracking-[0] mb-6;
+  }
+
+  .ila-terms-text-area h2 {
+    @apply text-[25px] leading-[120%] font-[700] uppercase mb-[16px];
+  }
+
+  .ila-terms-text-area p {
+    @apply mb-6 text-[18px] leading-[24px];
+  }
+
+  .ila-terms-text-area ul {
+    @apply list-disc ml-[22px] mb-[26px] space-y-[10px];
+  }
+
+  .ila-terms-text-area li {
+    @apply text-[18px] leading-[28px];
+  }
+}
+
+.employeeBio {
+  overflow: hidden;
+
+  break-inside: auto;
+  break-after: auto;
+  break-before: auto;
+  white-space: normal;
+}
+
+.employeeBio p {
+  margin-bottom: 30px;
+}
+
+.clamp-three-lines {
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  overflow: hidden;
+  -webkit-box-orient: vertical;
+}
